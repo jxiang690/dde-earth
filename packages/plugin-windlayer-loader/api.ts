@@ -1,0 +1,7 @@
+import type { WindLayerLoader } from ".";
+
+declare module "dde-earth" {
+  namespace LayerManager {
+    interface Loaders extends WindLayerLoader.Loaders {}
+  }
+}
